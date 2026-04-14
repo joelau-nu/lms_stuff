@@ -1,0 +1,14 @@
+<?xml version="1.0"?>
+<extensions>
+  <details>
+    <title lang="EN">Material Skin (6.2.4)</title>
+  </details>
+  <plugins>
+    <plugin name="MaterialSkin" version="6.2.4" minTarget="7.9.0" maxTarget="*">
+      <title lang="EN">Material Skin</title>
+      <desc lang="EN">Material themed skin (stable).</desc>
+      <url>https://github.com/CDrummond/lms-material/releases/download/6.2.4/lms-material-6.2.4.zip</url>
+      <creator>Craig Drummond</creator>
+    </plugin>
+  </plugins>
+</extensions>
